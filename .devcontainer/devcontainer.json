@@ -1,0 +1,13 @@
+{
+  "name": "Project Osprey",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bookworm",
+  "remoteUser": "root",
+  "containerEnv": {
+    "ANDROID_HOME": "/home/vscode/.android-sdk",
+    "ANDROID_SDK_ROOT": "/home/vscode/.android-sdk"
+  },
+  "remoteEnv": {
+    "PATH": "${containerEnv:PATH}:/home/vscode/.android-sdk/cmdline-tools/latest/bin:/home/vscode/.android-sdk/platform-tools"
+  },
+  "postCreateCommand": "bash .devcontainer/post.sh"
+}
