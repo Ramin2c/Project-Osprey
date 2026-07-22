@@ -29,19 +29,23 @@ The implementation will begin on Android to allow all team members to contribute
 
 ```text
 .
-├── .devcontainer/
-├── app/
-├── docs/
-├── scripts/
+├── Agenda.md
+├── Day1.md … Day8.md
+├── DevEnv.md
 ├── README.md
-└── DAY1_SETUP.md
+└── .gitignore
 ```
+
+The DevContainer configuration and Android application project are planned Day
+2 and Day 3 work, so they are not yet present in this repository.
 
 ---
 
 # Development Environment
 
-Development is performed inside a DevContainer.
+The Android-first prototype will be developed inside a DevContainer. The
+configuration is planned for Day 2; until then, this repository contains the
+learning roadmap and environment documentation.
 
 The container will contain:
 
@@ -55,7 +59,8 @@ The container will contain:
 * Codex CLI
 * Ollama client
 
-Android Studio, the Android Emulator and the Android SDK graphical tools are installed on the Windows host and will be configured later.
+Android Studio, the Android Emulator and the Android SDK graphical tools run on
+the Windows host and are configured during Day 2.
 
 ---
 
@@ -91,7 +96,8 @@ feature/arya/networking
 
 ## Commit Policy
 
-All Git operations must be executed **from inside the DevContainer**.
+Once the DevContainer is available, all project Git operations must be executed
+**from inside the DevContainer**.
 
 This includes:
 

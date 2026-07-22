@@ -1,6 +1,6 @@
 # Development Environment Overview
 
-This document describes the development environment, tools, SDKs and overall software architecture used in **Project Osprey**.
+This document describes the target development environment, tools, SDKs and overall software architecture for the Android-first **Project Osprey** prototype.
 
 The goal is to provide every team member with a reproducible and consistent development environment.
 
@@ -10,7 +10,13 @@ The goal is to provide every team member with a reproducible and consistent deve
 
 The project uses a **Windows + DevContainer** workflow.
 
-The host machine is responsible for virtualization and hardware access, while all development work is performed inside the DevContainer.
+The Windows host is responsible for virtualization, Android Studio, the Android
+Emulator, and hardware access. Source editing, builds, tests, Git operations,
+and command-line tooling are performed inside the DevContainer once it has been
+created during Day 2.
+
+The repository currently contains the roadmap and environment documentation;
+the DevContainer configuration and Android project are Day 2 and Day 3 work.
 
 ```text
                  Windows Host
@@ -147,13 +153,20 @@ Responsible for:
 * reading logs
 * communicating with the host ADB server
 
+The connection from a DevContainer to the Windows-host ADB server is not
+automatic. Day 2 must configure a reachable host endpoint for the ADB client,
+verify that `adb devices` sees the emulator or phone from inside the container,
+and document the chosen configuration for the team.
+
 ---
 
 # Version Control
 
 Git is installed inside the DevContainer.
 
-All Git operations must be executed from inside the DevContainer.
+Once the DevContainer is available, all day-to-day project Git operations must
+be executed from inside it. Cloning the repository during Day 1 is the initial
+bootstrap exception.
 
 Examples:
 
@@ -269,7 +282,7 @@ The future iOS version will replace only the platform-specific components while 
 
 ---
 
-# Project Architecture
+# Target Project Architecture
 
 ```text
 UI

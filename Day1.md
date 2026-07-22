@@ -4,9 +4,10 @@ Welcome to **Project Osprey**.
 
 This guide will help you prepare your computer for development.
 
-Today's goal is only to install the basic development tools.
+Today's goal is to complete the host prerequisites and introduce the Git workflow.
 
-Android Studio, the Android Emulator and device debugging will be configured later.
+The DevContainer configuration, Android build tooling, Android Emulator, and
+device debugging are Day 2 work.
 
 ---
 
@@ -93,45 +94,30 @@ code .
 
 ---
 
-# Step 6 — Open the DevContainer
+# Step 6 — Prepare for the DevContainer
 
-When VS Code detects the DevContainer configuration:
+The Dev Containers extension is installed today, but the DevContainer
+configuration is created and opened on Day 2.
 
-Select:
+At that point, choose:
 
 > Reopen in Container
 
-The first build may take several minutes.
-
-Be patient.
+The first container build may take several minutes.
 
 ---
 
-# Step 7 — Verify the Environment
+# Step 7 — Environment Verification (Day 2)
 
-Open a terminal inside the DevContainer.
-
-Run:
-
-```bash
-java --version
-```
-
-```bash
-git --version
-```
-
-```bash
-python3 --version
-```
-
-If all commands succeed, the DevContainer is working correctly.
+After the DevContainer has been created on Day 2, verify the Java, Git,
+Python, Android build-tooling, emulator, and ADB workflow from inside the
+container.
 
 ---
 
-# Step 8 — Configure Git
+# Step 8 — Configure Git (Day 2)
 
-Inside the DevContainer only:
+Configure Git inside the DevContainer after it is available on Day 2:
 
 ```bash
 git config --global user.name "Your Name"
@@ -149,11 +135,11 @@ git config --global --list
 
 ---
 
-# Step 9 — Create Your Feature Branch
+# Step 9 — Create Your Feature Branch (Day 2)
 
-Never work directly on `main`.
+After the DevContainer is available, never work directly on `main`.
 
-Create your own branch.
+Create your own branch from inside it.
 
 Example:
 
@@ -200,6 +186,7 @@ Do **not**:
 * Commit directly to `main`.
 * Push unfinished work to `main`.
 * Develop outside the DevContainer.
+* Commit/Push none project source files such as executables or compile cache
 
 ---
 
@@ -211,10 +198,7 @@ Before continuing to Day 2, verify:
 * VS Code installed
 * Dev Containers extension installed
 * Repository cloned
-* DevContainer opens successfully
-* Java available
-* Git configured
-* Python available
-* Personal feature branch created
+* Ready to create and open the DevContainer on Day 2
+* Understand the Git workflow and feature-branch policy
 
-If all items are complete, you are ready for the Android development setup in Day 2.
+If all items are complete, you are ready to create the Android development environment on Day 2.
