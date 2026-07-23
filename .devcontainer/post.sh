@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-set -eu pipefail
+set -eu
+#set -euo pipefail
 
 # Installs the python and its dependencies 
 echo "Installing python..."
@@ -53,9 +54,9 @@ if [ ! -x "${SDKMANAGER}" ]; then
   rm -f "${ARCHIVE}"
 fi
 
-set +o pipefail
+# set +o pipefail
 yes | "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" --licenses >/dev/null
-set -o pipefail
+# set -o pipefail
 
 "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" \
   "platform-tools" \

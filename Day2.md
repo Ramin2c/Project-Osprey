@@ -68,6 +68,8 @@ If the setup script fails, copy the terminal error into the team setup notes rat
 adb devices -l
 ```
 
+**NOTE** you might need to install the [SDK Platform Tools](https://developer.android.com/tools/releases/platform-tools) separately in your Windows host environment, i.e. in case *adb* is not recognized or found. 
+
 **Expected result:** the Windows-host ADB server lists an emulator device.
 
 ### 5. Configure ADB from the DevContainer to the Windows host
@@ -111,8 +113,3 @@ adb devices -l
 ## Expected outcome
 
 Each participant can open the project in the DevContainer and verify the Android toolchain, Windows-host emulator, and ADB workflow.
-
-## Notes / open questions
-
-* Does every team member’s Windows/Docker setup reach `host.docker.internal` reliably?
-* Is the ADB firewall rule appropriately restricted to the local development environment?
