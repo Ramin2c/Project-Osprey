@@ -63,4 +63,6 @@ yes | "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" --licenses >/dev/null
   "platforms;android-${ANDROID_API_LEVEL}" \
   "build-tools;${ANDROID_BUILD_TOOLS}"
 
+sdk install gradle
+
 echo "All post operations finished."
