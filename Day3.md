@@ -62,7 +62,7 @@ The goal for this step is to create the smallest useful Android app that proves 
 
     3. Create a minimal Android project.
 
-            For now, keep the app simple. The first version only needs to show a basic "Hello World" screen.
+        For now, keep the app simple. The first version only needs to show a basic "Hello World" screen.
             Initial project shape:
 
         ```bash
@@ -81,15 +81,13 @@ The goal for this step is to create the smallest useful Android app that proves 
         * the emulator can launch the app
         * the team understands the basic edit-build-run loop
 
-        Refer to [Hello World Guideline](HelloWorld-Guide.md) to learn how to build your first Android app.
+    5. Build it from inside the DevContainer and run it on the Android Emulator.
+       
+        * Refer to [Hello World Guideline](HelloWorld-Guide.md) to learn how to build your first Android app.
 
-    5. Commit only after the project structure is understood.
+        * Try to run it on both an Android phone through ADB and the emulator provided by Android Studio.
 
-        Before committing, review the generated files so the team has a rough idea of what was created and why.
-
-* Build it from inside the DevContainer and run it on the Android Emulator.
-* Optionally run it on an Android phone through ADB.
-* If time permits, explore how AI tools could support learning and development.
+    * If time permits, explore how AI tools could support learning and development.
 
 ## Expected outcome
 

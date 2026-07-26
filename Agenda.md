@@ -1,7 +1,7 @@
 # Project Osprey Learning Agenda
 
 This is a flexible learning roadmap for the Android-first prototype. The
-development environment is defined in `DevEnv.md`; controller and flight-control
+development environment is defined in [Development Environment Overview](docs/DevEnv.md); controller and flight-control
 details will be refined as the team learns more. Each day should be refined
 shortly before it is run, based on the results of the previous days.
 

@@ -2,7 +2,7 @@
 
 ## Goal
 
-Prepare the shared Android-first environment described in `DevEnv.md`.
+Prepare the shared Android-first environment described in [Development Environment Overview](docs/DevEnv.md).
 
 ## Topics
 
