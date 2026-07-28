@@ -65,4 +65,10 @@ yes | "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" --licenses >/dev/null
 
 sdk install gradle
 
+
+echo "Setting up AI tools in the environment"
+curl -fsSL https://ollama.com/install.sh | sh
+curl -fsSL https://opencode.ai/install | bash
+ollama create gemma4-agent -f models/gemma4e4b.model
+
 echo "All post operations finished."
