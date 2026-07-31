@@ -9,5 +9,11 @@
   "remoteEnv": {
     "PATH": "${containerEnv:PATH}:/home/vscode/.android-sdk/cmdline-tools/latest/bin:/home/vscode/.android-sdk/platform-tools"
   },
-  "postCreateCommand": "bash .devcontainer/post.sh"
+   "customizations": {
+      "vscode": {
+         "extensions": [
+            "sst-dev.opencode"         ]
+      }
+   },
+  "postCreateCommand": "./.devcontainer/post.sh"
 }

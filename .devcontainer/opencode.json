@@ -1,0 +1,18 @@
+{
+  "$schema": "https://opencode.ai",
+  "model": "ollama/gemma4-agent",
+  "provider": {
+    "ollama": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local gemma4 model",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      },
+      "models": {
+        "gemma4-agent": {
+          "name": "gemma4-agent"
+        }
+      }
+    }
+  }
+}

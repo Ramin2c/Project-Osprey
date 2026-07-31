@@ -39,6 +39,10 @@ There are two important players when it comes to running AI models locally:
 Install Ollama from its official website, then open a terminal and check that it works:
 
 ```bash
+ollama serve
+```
+
+```bash
 ollama --version
 ```
 
@@ -72,7 +76,7 @@ Once connected, OpenCode can use the local Ollama model to assist with the Proje
 
 For coding experiments, start with a small coding-focused model that runs comfortably on your computer.
 
-A practical starting point is **Qwen2.5-Coder**. If your hardware is powerful enough, larger coding models can be tested later:
+If your hardware is powerful enough, a practical starting point is **Qwen2.5-Coder**:
 
 ```bash
 ollama launch opencode --model qwen2.5-coder
@@ -84,9 +88,10 @@ Just remember that not all AI models and agentic models, i.e. some won't perform
 ollama launch opencode --model gemma4-agent
 ```
 
-You may also need to tell Ollama how to find this model by putting the correct definition in a .model file. Look at the [gemma4e4b.model](models/gemma4e4b.model) as an example. To use the model file:
+And in that case, you also need to tell Ollama how to find this model by putting the correct definition in a .model file. Look at the [gemma4e4b.model](models/gemma4e4b.model) as an example. To use the model file:
 
 ```bash
+ollama create gemma4-agent -f models/gemma4e4b.model #run this only once
 ollama launch opencode --model gemma4-agent
 ```
 
@@ -121,3 +126,5 @@ Understand the result
     ↓
 Commit only working changes
 ```
+
+The current dev environment is setting the AI enviornment with Ollama and OpenCode using the gemma4e4b model, so you won't need to repeat all if these instructions every time. The OpenCode extension is also available in within the same container, so just try Ctrl+Shift+P, choose "Open opencode" from the menu and enjoy AI coding! 

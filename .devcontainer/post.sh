@@ -17,9 +17,6 @@ echo "Pip version:"
 python3 -m pip --version
 sudo ln -sf /usr/bin/python3 /usr/local/bin/python
 
-echo "Installing Python dependencies..."
-# pip install -r /workspaces/RBC/.devcontainer/requirements.txt
-
 # Installs the Android command-line SDK
 
 echo "Installing Android..."
@@ -63,12 +60,25 @@ yes | "${SDKMANAGER}" --sdk_root="${ANDROID_SDK_ROOT}" --licenses >/dev/null
   "platforms;android-${ANDROID_API_LEVEL}" \
   "build-tools;${ANDROID_BUILD_TOOLS}"
 
+set +u  
+. /usr/local/sdkman/bin/sdkman-init.sh
 sdk install gradle
-
+set -u  
 
 echo "Setting up AI tools in the environment"
+apt-get update
+apt-get install zstd
 curl -fsSL https://ollama.com/install.sh | sh
 curl -fsSL https://opencode.ai/install | bash
+
+echo "Running ollama in the background"
+ollama serve &
+sleep 10
 ollama create gemma4-agent -f models/gemma4e4b.model
+
+echo "Setting OpenCode default model to Gemma4e4b"
+mkdir ~/.config
+mkdir ~/.config/opencode
+cp .devcontainer/opencode.json ~/.config/opencode/opencode.json
 
 echo "All post operations finished."
