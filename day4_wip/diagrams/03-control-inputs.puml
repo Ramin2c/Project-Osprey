@@ -1,0 +1,15 @@
+@startuml
+title Project Osprey — Control Inputs
+actor User
+rectangle "Controller A" as A
+rectangle "Controller B" as B
+rectangle "Head / Orientation Input" as Head
+rectangle "Controller Application" as App
+User --> A : Flight input
+User --> B : Flight input
+User --> Head : Head rotation
+A --> App : Controller values
+B --> App : Controller values
+Head --> App : Orientation / yaw value
+App --> App : Merge and process inputs
+@enduml

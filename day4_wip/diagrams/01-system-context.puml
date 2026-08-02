@@ -1,0 +1,11 @@
+@startuml
+title Project Osprey — System Context
+actor User
+rectangle "Project Osprey\nController System" as Osprey
+rectangle Drone
+rectangle "Development / Test Environment" as Dev
+User --> Osprey : Control inputs\nand head movement
+Osprey --> Drone : Wireless control commands
+Drone --> Osprey : Status / telemetry\n(if supported)
+Dev --> Osprey : Software and configuration
+@enduml

@@ -1,0 +1,15 @@
+@startuml
+title Project Osprey — Main Information Flow
+actor User
+rectangle "Input Devices" as Inputs
+rectangle "Mobile Controller App" as App
+rectangle "Wireless Communication" as Network
+rectangle Drone
+User --> Inputs : Movement and controls
+Inputs --> App : Raw input values
+App --> App : Combine and process inputs
+App --> Network : Control packet
+Network --> Drone : Flight command
+Drone --> Network : Optional feedback
+Network --> App : Optional status / telemetry
+@enduml

@@ -1,0 +1,17 @@
+@startuml
+title Project Osprey — Development and Test Environment
+rectangle "Developer Computer" as PC
+rectangle "VS Code" as VSCode
+rectangle "Dev Container" as Container
+rectangle "AI Development Tools" as AI
+rectangle "Mobile Device" as Mobile
+rectangle "Simulator / Emulator" as Sim
+rectangle "Drone Hardware" as Drone
+PC --> VSCode
+VSCode --> Container : Development
+AI --> Container : Development assistance
+PC --> Mobile : Build / deploy / debug
+PC --> Sim : Build / test
+Mobile --> Drone : Control commands
+Sim --> Sim : Test control logic
+@enduml
