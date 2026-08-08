@@ -12,7 +12,9 @@
    "customizations": {
       "vscode": {
          "extensions": [
-            "sst-dev.opencode"         ]
+            "sst-dev.opencode",
+            "jebbs.plantuml"
+         ]
       }
    },
   "postCreateCommand": "./.devcontainer/post.sh"

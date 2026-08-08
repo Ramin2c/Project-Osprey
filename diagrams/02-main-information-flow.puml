@@ -1,0 +1,11 @@
+@startuml
+title Project Osprey — Main Information Flow
+skinparam linetype ortho
+actor User
+rectangle "Input Devices (mobile phone and controllers)" as Inputs
+rectangle "Mobile Controller App" as App
+rectangle Drone
+User --> Inputs : Movement and controls
+Inputs --> App : Raw input values
+App --> Drone : Flight commands
+@enduml

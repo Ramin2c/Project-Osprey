@@ -65,20 +65,23 @@ set +u
 sdk install gradle
 set -u  
 
-echo "Setting up AI tools in the environment"
-apt-get update
-apt-get install zstd
-curl -fsSL https://ollama.com/install.sh | sh
-curl -fsSL https://opencode.ai/install | bash
+# Graphviz
+sudo apt install graphviz --yes
 
-echo "Running ollama in the background"
-ollama serve &
-sleep 10
-ollama create gemma4-agent -f models/gemma4e4b.model
+echo "Setting up AI tools in the environment <<SKIPPED>>"
+# apt-get update
+# apt-get install zstd
+# curl -fsSL https://ollama.com/install.sh | sh
+# curl -fsSL https://opencode.ai/install | bash
 
-echo "Setting OpenCode default model to Gemma4e4b"
-mkdir ~/.config
-mkdir ~/.config/opencode
-cp .devcontainer/opencode.json ~/.config/opencode/opencode.json
+# echo "Running ollama in the background"
+# ollama serve &
+# sleep 10
+# ollama create gemma4-agent -f models/gemma4e4b.model
+
+# echo "Setting OpenCode default model to Gemma4e4b"
+# mkdir ~/.config
+# mkdir ~/.config/opencode
+# cp .devcontainer/opencode.json ~/.config/opencode/opencode.json
 
 echo "All post operations finished."
