@@ -202,3 +202,12 @@ Before continuing to Day 2, verify:
 * Understand the Git workflow and feature-branch policy
 
 If all items are complete, you are ready to create the Android development environment on Day 2.
+
+# One Last Thing
+Remember that the code and commands used throughout **these lessons are examples, not absolute answers**. The actual implementation in the repository may differ from what you see in the instructions.
+
+Software development also evolves quickly. Languages, libraries, tools, and best practices change over time, so code that works today may need to be adapted tomorrow.
+
+Take that as one final lesson from Day 1:
+
+    Good developers don't just learn how things work today — they learn how to keep learning, experimenting, and adapting.

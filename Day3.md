@@ -83,7 +83,7 @@ The goal for this step is to create the smallest useful Android app that proves 
 
     5. Build it from inside the DevContainer and run it on the Android Emulator.
        
-        * Refer to [Hello World Guideline](HelloWorld-Guide.md) to learn how to build your first Android app.
+        * Refer to [Hello World Guideline](docs/HelloWorld-Guide.md) to learn how to build your first Android app.
 
         * Try to run it on both an Android phone through ADB and the emulator provided by Android Studio.
 
