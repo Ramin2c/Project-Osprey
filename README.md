@@ -136,14 +136,3 @@ Everyone is encouraged to:
 
 The objective is not only to build a drone controller but also to gain practical experience with modern software engineering practices.
 
----
-
-# Team
-
-Project Osprey
-
-Team members:
-
-* Ramin
-* Sam
-* Arya
