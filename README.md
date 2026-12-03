@@ -1,4 +1,5 @@
 # Project Osprey
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Overview
 
@@ -136,3 +137,8 @@ Everyone is encouraged to:
 
 The objective is not only to build a drone controller but also to gain practical experience with modern software engineering practices.
 
+## License
+
+Project Osprey is licensed under the [MIT License](LICENSE).
+
+This project is an open-source hobby and educational initiative aimed at encouraging curiosity, experimentation, and hands-on learning in software engineering, mobile development, and robotics, particularly among high school students.
